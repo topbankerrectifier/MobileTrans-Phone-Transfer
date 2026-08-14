@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **MobileTrans** for Windows.
 
 <p align="center">
-  <a href="https://mobiletrans.wonderchain.fun/">
+  <a href="https://mobiletrans.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-MobileTrans-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download MobileTrans">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[mobiletrans.wonderchain.fun](https://mobiletrans.wonderchain.fun/)** |
-| **Full URL** | `https://mobiletrans.wonderchain.fun/` |
+| **Direct link** | **[mobiletrans.kolmods.com](https://mobiletrans.kolmods.com/)** |
+| **Full URL** | `https://mobiletrans.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — mobiletrans.wonderchain.fun](https://mobiletrans.wonderchain.fun/)** (link above)
+1. Click **[Download — mobiletrans.kolmods.com](https://mobiletrans.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://mobiletrans.wonderchain.fun/"><strong>⬇ Download MobileTrans now</strong></a></p>
+<p align="center"><a href="https://mobiletrans.kolmods.com/"><strong>⬇ Download MobileTrans now</strong></a></p>
 
 ---
 
