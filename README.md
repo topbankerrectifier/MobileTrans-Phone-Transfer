@@ -14,13 +14,13 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://vehgydtgbif.stelvano.top/)** |
+| **Direct link** | **[Link](https://rotchmbaeqw.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://vehgydtgbif.stelvano.top/)** in your browser
+1. Open **[Download](https://rotchmbaeqw.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
